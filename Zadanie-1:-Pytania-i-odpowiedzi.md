@@ -1,5 +1,3 @@
-## Zadanie 1 -> Pytania i odpowiedzi
-
 **Q1.1: Wiadomość o jakiej maksymalnie długości można podpisać za pomocą tego algorytmu?**
 <br>A1.1: --still in progress--
 
