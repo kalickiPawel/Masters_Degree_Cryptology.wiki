@@ -24,8 +24,33 @@
 
 <b>This program to generate public key use modular multiplicative inverse function.</b>
 
-<p>Figure below presenting declaration of attributes of PlainRSA class (public key is generated with method modinv):
+<p>Below presenting declaration of variables (public key is generated with method mod_inv()):</p>
 
-On figure below is located example with implementation of modular multiplicative inverse function:
-For function above is needed euclidean algorithm:
-</p>
+```python
+n = p * q
+e = 65537
+phi = (p - 1) * (q - 1)
+d = mod_inv(e, phi)
+```
+
+<p>Below is located example with implementation of modular multiplicative inverse function:</p>
+
+```python
+def mod_inv(self, a, m):
+    g, x, y = self.euclidean_algorithm(a, m)
+    if g != 1:
+        raise Exception('modular inverse does not exist')
+    else:
+        return x % m
+```
+
+<p>For function above is needed euclidean algorithm:</p>
+
+```python
+def euclidean_algorithm(a, b):
+    if a == 0:
+        return b, 0, 1
+    else:
+        g, y, x = euclidean_algorithm(b % a, a)
+        return g, x - (b // a) * y, y
+```
