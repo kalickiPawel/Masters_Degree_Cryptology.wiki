@@ -8,8 +8,8 @@ tj. dla 2048, 3072, 4096, 7680 bitów?**
 <br>
 | Wartość modułu | PlainRSA: Czas [s] | FDH-RSA: Czas [s] |
 |----------|:-------------:|-------:|
-| 2048 |  --still in progress-- |  --still in progress-- |
-| 3072 | --still in progress-- |  --still in progress-- |
+| 2048 |  0.1971863906 |  --still in progress-- |
+| 3072 |  0.6860690117 |  --still in progress-- |
 | 4096 | --still in progress-- |  --still in progress-- |
 | 7680 | --still in progress-- |  --still in progress-- |
 
