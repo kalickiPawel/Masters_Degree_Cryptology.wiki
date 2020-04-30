@@ -1,5 +1,5 @@
 **Q1.1: Wiadomość o jakiej maksymalnie długości można podpisać za pomocą tego algorytmu?**
-<br><p>Maksymalna długość jaką można podpisać za pomocą tego algorytmu jest równa długości modułu N</p>
+<br><p>Maksymalna długość jaką można podpisać za pomocą tego algorytmu jest równa wartości modułu N</p>
 
 ***
 
