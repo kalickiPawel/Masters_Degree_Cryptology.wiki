@@ -13,7 +13,7 @@
 
 ***
 
-**Q1.3: What is an example number connsisting of 4096 bits and how large is the number?**
+**Q1.3: What is an example number consisting of 4096 bits and how large is the number?**
 <p>A1.3: --still in progress--</p>
 
 ***
