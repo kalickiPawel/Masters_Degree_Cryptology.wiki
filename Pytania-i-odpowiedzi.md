@@ -6,7 +6,7 @@
 **Q1.2: Jaki jest czas wykonania operacji podpisywania i weryfikacji podpisu dla różnych wartości modułu,
 tj. dla 2048, 3072, 4096, 7680 bitów?**
 <br>
-| Wartość modułu | PlainRSA: Czas [s] | FDH-RSA: Czas [s] |
+| Module values | PlainRSA: Time [s] | FDH-RSA: Time [s] |
 |----------|:-------------:|-------:|
 | 2048 |  0.1971863906 |  --still in progress-- |
 | 3072 |  0.6860690117 |  --still in progress-- |
