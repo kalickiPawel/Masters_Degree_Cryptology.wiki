@@ -10,7 +10,7 @@ tj. dla 2048, 3072, 4096, 7680 bitów?**
 |----------|:-------------:|-------:|
 | 2048 |  0.1971863906 |  --still in progress-- |
 | 3072 |  0.6860690117 |  --still in progress-- |
-| 4096 | --still in progress-- |  --still in progress-- |
+| 4096 |  1.4349672794 |  --still in progress-- |
 | 7680 | --still in progress-- |  --still in progress-- |
 
 ***
