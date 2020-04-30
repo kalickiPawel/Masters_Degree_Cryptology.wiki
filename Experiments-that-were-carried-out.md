@@ -2,7 +2,7 @@
 <p>Generated random signature <b>s</b> and calculated <b>m = s^e mod N</b>. On the output is received the pair <b>(s,&#160;m)</b> - signature, message - generated despite not using the private key.</p>
 
 **2. Obtaining the key for m = m1\*m2 mod N**
-<p>The adversary chose two messages - <b>m1, m2</b> - that kind of <b>m = m1 * m2 mod N</b>. Then he obtained signatures for messages <b>s1</b> and <b>s2</b>, respectively. The adversary calculated the signature for <b>m</b> using a <b>s = s1 * s2 mod N</b>.</p>
+<p>The adversary chose two messages - <b>m1, m2</b> - that kind of <b>m = m1 * m2 mod N</b>. Then he obtained signatures for messages <b>s1</b> and <b>s2</b>, respectively. <br> The adversary calculated the signature for <b>m</b> using a <b>s = s1 * s2 mod N</b>.</p>
 
 **3. Attack on encryption using RSA.**
 <p>The given ciphertext is 2829246759667430901779973875(decimal notation). It has been encrypted with the PlainRSA algorithm with a public key e=3 and
