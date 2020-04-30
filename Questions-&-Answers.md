@@ -20,7 +20,7 @@
 ***
 
 ### Q1.4: How the public key value is determined? ###
-<p>Public key value is calculate using two large prime numbers similar in length (<b>p</b> and <b>q</b>) generated so randomly how is that possible. Then the key is obtained based on the equation <b>mod((p-1)*(q-1))</b>. The product of <b>p</b> and <b>q</b> is the part of the key marked with the letter <b>N</b>.</p>
+<p>Public key value is calculate using two large prime numbers similar in length (<b>p</b> and <b>q</b>) generated so randomly as is that possible. Then the key is obtained based on the equation <b>mod((p-1)*(q-1))</b>. The product of <b>p</b> and <b>q</b> is the part of the key marked with the letter <b>N</b>.</p>
 
 <b>This program to generate public key use modular multiplicative inverse function.</b>
 
