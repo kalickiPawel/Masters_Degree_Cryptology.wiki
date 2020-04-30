@@ -1,5 +1,5 @@
 **1. no-message attack**
-<p>Generated random signature <b>s</b> and calculated <b>m = s^e mod N</b>. On the output is received the pair <b>(s,&#m)</b> - signature, message - generated despite not using the private key.</p>
+<p>Generated random signature <b>s</b> and calculated <b>m = s^e mod N</b>. On the output is received the pair <b>(s,&# m)</b> - signature, message - generated despite not using the private key.</p>
 
 **2. Uzyskanie klucza dla m = m1\*m2 mod N**
 <p>Adwersarz wybierał dwie wiadomości m1, m2 takie, że m = m1*m2 mod N. Następnie uzyskał podpisy dla wiadomości m1, m2 odpowiednio s1 i s2. Adwersarz obliczył podpis dla m jako s = s1*s2 mod N.</p>
