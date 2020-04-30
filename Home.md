@@ -1,4 +1,4 @@
-# Welcome to the Cryptology laboratory exercises no. 3 wiki! #
+# Welcome to the Cryptology no. 3 wiki! #
 
 The purpose of the laboratory exercises was study of issues related to security of implementation RSA signature algorithm and get acquainted with security models of digital signatures schemas.
 
